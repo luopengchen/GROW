@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "GROW: Watermark Generation with Progressive Guidance for Diffusion Models"
+message: "If you use this software, please cite the paper below."
+type: software
+authors:
+  - family-names: Luo
+    given-names: Pengcheng
+    affiliation: "Peking University"
+  - family-names: Jia
+    given-names: Zexi
+    affiliation: "WeChat AI, Tencent"
+  - family-names: Zhong
+    given-names: Yijia
+    affiliation: "Fudan University"
+  - family-names: Zhang
+    given-names: Jinchao
+    affiliation: "WeChat AI, Tencent"
+  - family-names: Zhou
+    given-names: Jie
+    affiliation: "WeChat AI, Tencent"
+preferred-citation:
+  type: conference-paper
+  title: "GROW: Watermark Generation with Progressive Guidance for Diffusion Models"
+  authors:
+    - family-names: Luo
+      given-names: Pengcheng
+    - family-names: Jia
+      given-names: Zexi
+    - family-names: Zhong
+      given-names: Yijia
+    - family-names: Zhang
+      given-names: Jinchao
+    - family-names: Zhou
+      given-names: Jie
+  conference:
+    name: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  year: 2026
